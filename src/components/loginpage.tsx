@@ -79,7 +79,7 @@ export default function LoginPage() {
                             type="text"
                             value={username}
                             onChange={(e) => setUsername(e.target.value)}
-                            className="w-full px-4 py-2 border border-gray-300 rounded-3xl focus:border-sky-400 focus:ring-0 outline-none"
+                            className="w-full px-4 py-2 border border-gray-300 text-gray-500 rounded-3xl focus:border-sky-400 focus:ring-0 outline-none"
                             placeholder="Username"
                         />
                     </div>
@@ -91,7 +91,7 @@ export default function LoginPage() {
                             type={showPassword ? "text" : "password"}
                             value={password}
                             onChange={(e) => setPassword(e.target.value)}
-                            className="w-full px-4 py-2 pr-10 border border-gray-300 rounded-3xl focus:border-sky-400 focus:ring-0 outline-none"
+                            className="w-full px-4 py-2 pr-10 border border-gray-300 text-gray-500 rounded-3xl focus:border-sky-400 focus:ring-0 outline-none"
                             placeholder="Password"
                         />
                         <button
@@ -99,7 +99,7 @@ export default function LoginPage() {
                             onClick={() => setShowPassword(!showPassword)}
                             className="absolute right-5 top-3.5 text-gray-600 hover:text-black"
                         >
-                            {showPassword ? <FaEyeSlash /> : <FaEye />}
+                            {showPassword ? <FaEye /> : <FaEyeSlash />}
                         </button>
                     </div>
 
